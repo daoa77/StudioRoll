@@ -1,0 +1,40 @@
+{
+  "source": "Soal quiz game MMI (1).docx",
+  "questions": [
+    {
+      "question": "Apa fungsi utama pencahayaan dalam fotografi?",
+      "options": ["Mengubah ukuran objek foto", "Menerangi objek, menampilkan bentuk dan tekstur, serta menciptakan suasana foto", "Menghilangkan seluruh bayangan pada objek", "Mengubah warna kamera"],
+      "correctIndex": 1,
+      "explanation": "Cahaya berfungsi untuk menerangi objek, menampilkan bentuk dan tekstur, serta menciptakan suasana foto.",
+      "wrongFeedback": "Jawaban kurang tepat! Cahaya berfungsi untuk menerangi objek, menampilkan bentuk dan tekstur, serta menciptakan suasana foto. Yuk, pelajari kembali fungsi cahaya dalam fotografi!"
+    },
+    {
+      "question": "Jika fotografer ingin menonjolkan tekstur wajah melalui bayangan, teknik pencahayaan yang paling sesuai adalah ...",
+      "options": ["Front Light", "Side Light", "Back Light", "Flat Light"],
+      "correctIndex": 1,
+      "explanation": "Teknik Side Light merupakan pencahayaan dari samping yang dapat menonjolkan tekstur wajah melalui bayangan.",
+      "wrongFeedback": "Jawaban kurang tepat! Teknik Side Light merupakan pencahayaan dari samping yang dapat menonjolkan tekstur wajah melalui bayangan. Coba pahami kembali jenis-jenis arah cahaya!"
+    },
+    {
+      "question": "Apa perbedaan utama intensitas cahaya dan kualitas cahaya?",
+      "options": ["Intensitas mengatur warna, kualitas mengatur bentuk objek", "Intensitas menunjukkan tingkat kecerahan, kualitas menunjukkan kelembutan atau kekerasan bayangan", "Intensitas mengatur ukuran kamera, kualitas mengatur jarak objek", "Keduanya memiliki arti yang sama"],
+      "correctIndex": 1,
+      "explanation": "Intensitas cahaya menunjukkan tingkat kecerahan, sedangkan kualitas cahaya menunjukkan kelembutan atau kekerasan bayangan.",
+      "wrongFeedback": "Jawaban kurang tepat! Intensitas cahaya menunjukkan tingkat kecerahan, sedangkan kualitas cahaya menunjukkan kelembutan atau kekerasan bayangan. Yuk, pelajari kembali perbedaannya!"
+    },
+    {
+      "question": "Seorang fotografer ingin menghasilkan bayangan yang lembut dan gradasi terang-gelap yang halus. Jenis cahaya yang sebaiknya digunakan adalah ...",
+      "options": ["Hard Light", "Semi Hard Light", "Soft Light", "Back Light"],
+      "correctIndex": 2,
+      "explanation": "Soft Light menghasilkan bayangan yang lembut dengan gradasi terang dan gelap yang halus.",
+      "wrongFeedback": "Jawaban kurang tepat! Soft Light menghasilkan bayangan yang lembut dengan gradasi terang dan gelap yang halus. Coba ingat kembali jenis-jenis kualitas cahaya!"
+    },
+    {
+      "question": "Seorang fotografer menggunakan Key Light dan Fill Light saat memotret seseorang. Jika Fill Light terlalu lemah, apa yang kemungkinan terjadi pada hasil foto?",
+      "options": ["Bayangan dari Key Light tetap terlihat lebih gelap dan kontras", "Seluruh objek menjadi siluet", "Tekstur objek menghilang sepenuhnya", "Cahaya belakang menjadi lebih terang"],
+      "correctIndex": 0,
+      "explanation": "Jika Fill Light terlalu lemah, bayangan dari Key Light akan tetap terlihat lebih gelap dan kontras.",
+      "wrongFeedback": "Jawaban kurang tepat! Jika Fill Light terlalu lemah, bayangan dari Key Light akan tetap terlihat lebih gelap dan kontras. Pelajari kembali fungsi Key Light dan Fill Light, ya!"
+    }
+  ]
+}

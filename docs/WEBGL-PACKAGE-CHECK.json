@@ -1,0 +1,13 @@
+{
+  "zip": "C:\\Users\\COMPUTER\\Documents\\Codex\\2026-10-31\\bertindaklah-sebagai-senior-unity-developer-saya\\outputs\\StudioRoll-WebGL-itchio.zip",
+  "files": 6,
+  "bytes": 30903683,
+  "sha256": "37d7c9b1f5839ac4e9e90a5d19fa4b697e3b5584915ab49f3d5a580142834bda",
+  "checks": [
+    "index at ZIP root",
+    "all Unity loader URLs exist",
+    "compiled WASM magic",
+    "itch.io file limits",
+    "ZIP integrity"
+  ]
+}

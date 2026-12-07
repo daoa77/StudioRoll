@@ -1,0 +1,15 @@
+STUDIO ROLL - WEBGL UNTUK ITCH.IO
+
+1. Buka itch.io dan buat/edit halaman game.
+2. Pada Kind of game, pilih HTML (game dimainkan di browser).
+3. Unggah StudioRoll-WebGL-itchio.zip, bukan ZIP folder proyek Unity.
+4. Tandai file untuk dimainkan di browser (This file will be played in the browser).
+5. Pilih Embed in page, ukuran 960 x 540 atau 1280 x 720. Aktifkan opsi fullscreen dan Click to play.
+6. Simpan halaman dan uji draft sebelum mempublikasikan.
+
+ZIP sudah berisi index.html di root dan folder Build. Tidak perlu mengekstrak atau mengunggah setiap file satu per satu.
+P1/P2 bermain lokal bergantian pada satu perangkat, bukan multiplayer online.
+Klik di dalam game untuk mengaktifkan audio jika browser menahan autoplay.
+Jangan menjalankan index.html lewat file://; gunakan HTTP server atau pratinjau itch.io.
+
+Panduan resmi: https://itch.io/docs/creators/html5
